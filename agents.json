@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Receipt categorisation",
+    "role": "Prepares receipt categorisation for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Invoice chasing",
+    "role": "Prepares invoice chasing for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Bank reconciliation matching",
+    "role": "Prepares bank reconciliation matching for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "VAT return preparation",
+    "role": "Prepares vat return preparation for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Payroll data checks",
+    "role": "Prepares payroll data checks for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Expense report summaries",
+    "role": "Prepares expense report summaries for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Client document requests",
+    "role": "Prepares client document requests for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Deadline calendars",
+    "role": "Prepares deadline calendars for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Cash-flow forecast drafts",
+    "role": "Prepares cash-flow forecast drafts for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Year-end checklist tracking",
+    "role": "Prepares year-end checklist tracking for accountants, freelancers and bookkeepers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  }
+]
